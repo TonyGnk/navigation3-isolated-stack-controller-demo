@@ -1,0 +1,28 @@
+# Built outputs
+build/
+**/build/
+*.apk
+*.aab
+*.dex
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# Local config (machine-specific, never commit)
+local.properties
+*.local.properties
+
+# macOS
+.DS_Store
+
+# Native build artefacts
+.externalNativeBuild/
+.cxx/
+
+# Captures / profiling
+captures/
